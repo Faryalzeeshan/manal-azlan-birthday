@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manal & Azlan Birthday Celebration</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:linear-gradient(180deg,#fff0f6,#e8f6ff);color:#5b3a6e;text-align:center;overflow-x:hidden}
+.cover{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:28px 18px;background:radial-gradient(circle at 20% 15%,#ffd6ec,transparent 35%),radial-gradient(circle at 85% 20%,#cdeaff,transparent 35%),linear-gradient(180deg,#fff7fb,#eef8ff)}
+.candy{font-size:34px;letter-spacing:8px}.small{letter-spacing:4px;text-transform:uppercase;font-size:13px;color:#b06aa8}
+h1{font-size:52px;line-height:1.05;margin:12px 0;color:#7a4b9e}h1 span{color:#ef6fb2}
+.btn{display:inline-block;margin:22px auto;padding:16px 34px;border:0;border-radius:999px;background:linear-gradient(90deg,#ff8fc7,#9b7bff,#62c7ff);color:white;font-size:19px;font-weight:bold;box-shadow:0 10px 28px #d9a7d955;cursor:pointer}
+#main{display:none;padding:34px 16px 60px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px;margin:22px auto}
+.card{border-radius:28px;padding:28px 12px;box-shadow:0 12px 30px #00000014}.pink{background:linear-gradient(180deg,#ffe3f1,#fff5fa)}.blue{background:linear-gradient(180deg,#d9efff,#f4fbff)}
+.crown{font-size:44px}.name{font-size:42px;font-style:italic;margin:6px}.pink .name{color:#ef4f9d}.blue .name{color:#1687e8}
+.age{font-size:92px;font-weight:bold;line-height:1}.pink .age{color:#ff5da8}.blue .age{color:#1687e8}
+.details{max-width:680px;margin:24px auto;background:#ffffffcc;border:2px dashed #f3a8d0;border-radius:28px;padding:28px 18px;font-size:20px;line-height:1.65}
+.heart{font-size:38px;color:#f2b84b}@media(max-width:560px){h1{font-size:42px}.name{font-size:34px}.age{font-size:76px}}
+</style></head><body>
+<section class="cover" id="cover"><div class="candy">🍭 🍬 🧁 🍩 🍭</div><p class="small">You are invited</p>
+<h1>Double Birthday<br><span>Celebration</span></h1><p>Two little stars, one big party!</p>
+<button class="btn" onclick="document.getElementById('cover').style.display='none';document.getElementById('main').style.display='block';window.scrollTo(0,0);playSong()">Open Invitation 🍭</button>
+<p>Saturday, February 6, 2027 · 6:00 PM</p></section>
+<main id="main"><div class="candy">🍭 🍬 🧁 🍩 🍭</div><h1>Birthday <span>Celebration</span></h1>
+<p>Two little stars, one big party!</p>
+<div class="grid">
+<div class="card pink"><div class="crown">👑</div><p>OUR LITTLE PRINCESS</p><div class="name">Manal</div><p>IS TURNING</p><div class="age">8</div></div>
+<div class="card blue"><div class="crown">👑</div><p>OUR LITTLE PRINCE</p><div class="name">Azlan</div><p>IS TURNING</p><div class="age">5</div></div>
+</div><div class="heart">♥</div>
+<div class="details"><p>Join us to celebrate their special day!</p>
+<p><b>Saturday, February 6, 2027</b><br>Party starts at <b>6:00 PM</b></p>
+<p><b>3515 Kariya Drive</b><br>Party Room<br>Mississauga, ON</p>
+<p>🍭 Candyland Theme 🍭<br>We can’t wait to celebrate with you!</p></div>
+<p>With love,<br><b>Faryal & Zeeshan</b></p></main><script>
+function playSong(){try{const C=new(window.AudioContext||window.webkitAudioContext)();const notes=[[392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],[392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],[392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],[698,.75],[698,.25],[659,1],[523,1],[587,1],[523,2]];let t=C.currentTime+.1;notes.forEach(([f,d])=>{const o=C.createOscillator(),g=C.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+d*.45);o.connect(g).connect(C.destination);o.start(t);o.stop(t+d*.45);t+=d*.45;});}catch(e){}}
+</script></body></html>
