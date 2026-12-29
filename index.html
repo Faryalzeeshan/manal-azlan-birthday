@@ -13,11 +13,11 @@ h1{font-size:52px;line-height:1.05;margin:12px 0;color:#7a4b9e}h1 span{color:#ef
 .details{max-width:680px;margin:24px auto;background:#ffffffcc;border:2px dashed #f3a8d0;border-radius:28px;padding:28px 18px;font-size:20px;line-height:1.65}
 .heart{font-size:38px;color:#f2b84b}@media(max-width:560px){h1{font-size:42px}.name{font-size:34px}.age{font-size:76px}}
 </style></head><body>
-<section class="cover" id="cover"><div class="candy">🍭 🍬 🧁 🍩 🍭</div><p class="small">You are invited</p>
+<section class="cover" id="cover"><div class="candy">✨ 🎈 🎂 🎈 ✨</div><p class="small">You are invited</p>
 <h1>Double Birthday<br><span>Celebration</span></h1><p>Two little stars, one big party!</p>
-<button class="btn" onclick="document.getElementById('cover').style.display='none';document.getElementById('main').style.display='block';window.scrollTo(0,0);playSong()">Open Invitation 🍭</button>
+<button class="btn" onclick="document.getElementById('cover').style.display='none';document.getElementById('main').style.display='block';window.scrollTo(0,0);playSong()">Open Invitation 🎵</button>
 <p>Saturday, February 6, 2027 · 6:00 PM</p></section>
-<main id="main"><div class="candy">🍭 🍬 🧁 🍩 🍭</div><h1>Birthday <span>Celebration</span></h1>
+<main id="main"><div class="candy">✨ 🎈 🎂 🎈 ✨</div><h1>Birthday <span>Celebration</span></h1>
 <p>Two little stars, one big party!</p>
 <div class="grid">
 <div class="card pink"><div class="crown">👑</div><p>OUR LITTLE PRINCESS</p><div class="name">Manal</div><p>IS TURNING</p><div class="age">8</div></div>
@@ -26,7 +26,7 @@ h1{font-size:52px;line-height:1.05;margin:12px 0;color:#7a4b9e}h1 span{color:#ef
 <div class="details"><p>Join us to celebrate their special day!</p>
 <p><b>Saturday, February 6, 2027</b><br>Party starts at <b>6:00 PM</b></p>
 <p><b>3515 Kariya Drive</b><br>Party Room<br>Mississauga, ON</p>
-<p>🍭 Candyland Theme 🍭<br>We can’t wait to celebrate with you!</p></div>
+<p>We can’t wait to celebrate with you!</p></div>
 <p>With love,<br><b>Faryal & Zeeshan</b></p></main><script>
 function playSong(){try{const C=new(window.AudioContext||window.webkitAudioContext)();const notes=[[392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],[392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],[392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],[698,.75],[698,.25],[659,1],[523,1],[587,1],[523,2]];let t=C.currentTime+.1;notes.forEach(([f,d])=>{const o=C.createOscillator(),g=C.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+d*.45);o.connect(g).connect(C.destination);o.start(t);o.stop(t+d*.45);t+=d*.45;});}catch(e){}}
 </script></body></html>
